@@ -79,9 +79,9 @@ MVP non-goals:
 
 Current visual reference:
 
-- [cat-head-reference-v1.png](../../assets/references/cat-head/cat-head-reference-v1.png)
-- [cat-head-reference-v3.png](../../assets/references/cat-head/cat-head-reference-v3.png) - preferred current visual/style reference.
-- [cat-head-reference-v4.png](../../assets/references/cat-head/cat-head-reference-v4.png) - preferred current fabrication/reference-sheet direction.
+- [cat-head-reference-v1.png](../../archive/cat-head-2026/assets/references/cat-head/cat-head-reference-v1.png)
+- [cat-head-reference-v3.png](../../archive/cat-head-2026/assets/references/cat-head/cat-head-reference-v3.png) - preferred current visual/style reference.
+- [cat-head-reference-v4.png](../../archive/cat-head-2026/assets/references/cat-head/cat-head-reference-v4.png) - preferred current fabrication/reference-sheet direction.
 
 Reference interpretation:
 

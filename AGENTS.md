@@ -14,41 +14,31 @@ This is a hardware-first repository for a Burning Man electric bike LED installa
 
 Prefer descriptive filenames that communicate the hardware or feature they affect, such as `docs/bom/led-strip-options.md` or `hardware/electrical/wiring/rear-harness.md`.
 
-Start at `hardware/mechanical/fabrication/3d-print/README.md` for retained
-fabrication milestones. The 2026-09-09 cleanup separated tiny and midsize heads
-while initially leaving large-head work for a separate review. On 2026-09-10 selected
-lower-shell print packages moved to cat-head-full-size-v1/working/ and all
-reports/ contents were retired. Historical report paths are no longer live.
-Legacy cat-head-small-v1 links outside reports/ remain. Midsize contracts
-now use retained package paths; their old generation authorizations remain
-fail-closed pending a fresh authorized preflight. Do not repin old validation
-evidence merely to bypass that hold.
-The user subsequently authorized large-head cleanup for a rebuild. Its README
-is the curated index of retained working states and frozen references; obsolete
-iterations and one-off tools were retired without changing retained geometry.
-Shared tiny/midsize dependencies remain. Both _archive_admin/ and
-.cleanup-recovery/ were subsequently permanently deleted after a verified
-GitHub backup of the retained work. Do not offer restoration from those folders.
-The current record and preserved inventories are in `docs/PROJECT_CLEANUP_PLAN.md`.
+Start new head work in [cat-head/](cat-head/README.md). Use its
+[plan](cat-head/PLAN.md) and [Fusion skill](.agents/skills/cat-head-cad-change-control/SKILL.md).
+Keep that folder self-contained. Store the single reviewed Fusion milestone
+in cat-head/cad/ with Git LFS. Put temporary exports in cat-head/out/.
+
+Skip [archive/cat-head-2026/](archive/cat-head-2026/) in routine searches
+and test discovery. Open a specific historical reference only when needed.
+Keep archived files read-only, including manual edits, contracts and pins.
+Inspect historical tools in a pre-move checkout if they require original
+paths. The older midsize generation and large-head print holds remain.
+Previously retired archives and reports are unavailable. The preserved
+inventories are in [the cleanup record](archive/cat-head-2026/docs/PROJECT_CLEANUP_PLAN.md).
 
 ## Build, Test, and Development Commands
 
-No project-specific build system is committed yet. When adding one, document exact commands in `README.md` and keep this guide in sync:
+Run from the repository root.
 
-- `make test`: run automated validation for tools or generated files.
-- `make lint`: run formatters, linters, or static checks.
-- `make export-patterns`: export Pixelblaze patterns, if tooling is added.
+```sh
+python -B -m unittest discover -s cat-head/tests
+node tests/automated/validate_mvp_bike_patterns.js
+```
 
-Avoid commands that depend on local absolute paths. Use environment variables for machine-specific configuration.
-
-Start the Fusion rebuild with the [project plan](docs/design/cat-head-project-plan.md)
-and [cat-head CAD review skill](.agents/skills/cat-head-cad-change-control/SKILL.md).
-The skill routes legacy changes to a separate procedure. The Fusion sketches live under
-`hardware/mechanical/fabrication/templates/cat-head-parametric-skeleton/`.
-Run `python -B -m unittest discover -s tests/automated -p "test_cat_head*skelet*.py"`
-with NumPy for the sketch tests. See `docs/design/cat-head-skeleton-v5.md`
-for the eye and mouth openings and Fusion MCP rebuild steps. Keep generated CAD in the
-ignored `out/` folder. These studies do not alter the retained print packages.
+The [Fusion rebuild instructions](cat-head/source/README.md) are for
+the active V5. Use relative paths or environment variables.
+Archived commands belong to their historical workstream.
 
 ## Coding Style & Naming Conventions
 
@@ -63,7 +53,7 @@ force-add new generated iterations, or treat a backup commit as print approval.
 
 ## Testing Guidelines
 
-Place automated tests under `tests/automated/` using filenames that identify the unit or behavior under test, such as `test_pixel_map.py`. Place manual checklists under `tests/manual/`. Cover logic that can be tested off-device, especially LED mapping, generated configuration, timing assumptions, and power-budget calculations.
+Keep head tests in cat-head/tests. Place other automated tests under `tests/automated/` using filenames that identify the unit or behavior under test, such as `test_pixel_map.py`. Place manual checklists under `tests/manual/`. Cover logic that can be tested off-device, especially LED mapping, generated configuration, timing assumptions, and power-budget calculations.
 
 For hardware-dependent behavior, document manual verification steps until automated hardware-in-the-loop tests exist.
 

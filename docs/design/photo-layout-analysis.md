@@ -53,7 +53,7 @@ Use the front/back bike photos as the baseline for LED placement, mechanical cle
 
 ## Phase 1 Reference Review
 
-Current visual reference: [phase1-led-reference-v3-current.png](../../assets/photos/Concepts/Bio-Luminescent%20Abyssinian/Phase_1_LED_References/phase1-led-reference-v3-current.png)
+Current visual reference: [phase1-led-reference-v3-current.png](../../assets/photos/Concepts/Selected/Bio-Luminescent%20Abyssinian/Phase_1_LED_References/phase1-led-reference-v3-current.png)
 
 What to keep:
 

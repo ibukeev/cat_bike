@@ -1,12 +1,8 @@
-# Documentation
+# Project notes
 
-Use this area for build instructions, design decisions, safety notes, and field notes.
-
-- `assembly/` - step-by-step installation and maintenance instructions.
-- `bom/` - parts lists, vendor links, quantities, and alternates.
-- `safety/` - power limits, fusing, waterproofing, strain relief, and Burning Man readiness checks.
-- `notes/` - rough notes, measurements, and decision records.
-
-## Current References
-
-- `bom/cat-mask-ready-made-options.md` - ready-made cat mask purchase options and STL leads.
+- [Current cat-head plan](../cat-head/PLAN.md)
+- [Bike project plan](PROJECT_PLAN.md)
+- [Lighting and visual design](design/)
+- [Bike lighting checkpoints](design-checkpoints/)
+- [Parts list](bom/initial-parts-list.md)
+- [Earlier head designs and review notes](../archive/cat-head-2026/)

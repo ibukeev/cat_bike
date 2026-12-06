@@ -1,0 +1,2 @@
+# Keep historical work out of routine ripgrep searches.
+/archive/

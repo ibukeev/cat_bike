@@ -7,8 +7,8 @@ description: Plan, model or review cat-head geometry and assembly in Autodesk Fu
 
 ## Choose the workstream
 
-- For the new Fusion head, start with the [project plan](../../../docs/design/cat-head-project-plan.md) and its current design checkpoint. For a plan or critique, leave geometry untouched.
-- For a change to retained assemblies, old releases or their validation tooling, read [Legacy FreeCAD change control](references/legacy-freecad.md) and [project constraints](references/project-constraints.md). Those rules and existing holds still apply to those assets, even if imported into Fusion. Treat old parts used for comparison as read-only. A historical dimension or approval does not authorize a new design.
+- For the new Fusion head, start with the [current head](../../../cat-head/README.md), [plan](../../../cat-head/PLAN.md) and [rebuild checkpoint](../../../cat-head/source/README.md). For a plan or critique, leave geometry untouched.
+- Skip the archive in ordinary work. Use the [archive index](../../../archive/cat-head-2026/README.md) to locate a specific old reference. Interpret legacy paths from that archive root or the pre-move revision. For a change to retained assemblies, old releases or their validation tooling, read [Legacy FreeCAD change control](references/legacy-freecad.md) and [project constraints](references/project-constraints.md). Those rules and existing holds still apply to those assets, even if imported into Fusion. Treat old parts used for comparison as read-only. A historical dimension or approval does not authorize a new design.
 - Use the local Autodesk Fusion MCP connection for live Fusion work. Legacy FreeCAD tools are only needed for legacy tasks. Neither connection is required for planning. Never execute embedded scripts from an imported file.
 
 ## Understand the assembly before changing it
@@ -23,10 +23,10 @@ description: Plan, model or review cat-head geometry and assembly in Autodesk Fu
 - Keep the approved silhouette, flat base and intended openings visible through changes. Drive shape with `headHeight`. Keep stock sizes, fasteners, wall and rib sections and clearances in real millimeters. Recheck affected fits and print boundaries after resizing.
 - Compare the result from the same viewpoint. If it looks wrong, inspect the location and revise it. Use local measurements to answer the question. A zero overlap can still leave parts touching, and a visible feature can be absent from the export.
 - Before a slow check, name the failure it could catch and the decision it could change. Run it only if both are clear. Reuse evidence for unchanged features when their dependencies are unchanged. No fixed screenshot pack, new chat or whole-head validation is required per edit.
-- After a meaningful change, update the short checkpoint required by [AGENTS.md](../../../AGENTS.md). Keep generated work in the ignored output directory. Separate what was seen in CAD, what was measured and what was physically tried.
+- After a meaningful change, update the short checkpoint required by [AGENTS.md](../../../AGENTS.md). Use cat-head/out/ for trial exports. Keep only the reviewed CAD milestone in cat-head/cad/. Separate what was seen in CAD, what was measured and what was physically tried.
 
 ## Before fabrication or riding
 
 - At a fabrication decision, check the actual exported part and sliced layers for intended connected bodies, missing sockets, isolated tabs, weak joints and bed clearance with brim and supports. Inspect the joint in context. Test an uncertain fit or light path on a small full-size sample.
-- Before riding, verify the assembled load path, retention, independent tether, steering, lamp and wiring clearance. Use the relevant [physical checks](../../../docs/design/cat-head-restart-plan.md#defects-to-design-against) and record unresolved failures.
+- Before riding, verify the assembled load path, retention, independent tether, steering, lamp and wiring clearance. Use the relevant [physical checks](../../../cat-head/references/bike.md#failures-worth-preventing) and record unresolved failures.
 - Keep reviews distinct from permission to fabricate, modify frozen assets or publish. Advance only within the user's requested scope.

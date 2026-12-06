@@ -1,0 +1,22 @@
+# Selected mechanical CAD/print milestones use LFS; this does not approve geometry.
+hardware/mechanical/**/*.[fF][cC][sS][tT][dD] filter=lfs diff=lfs merge=lfs -text
+hardware/mechanical/**/*.[bB][lL][eE][nN][dD] filter=lfs diff=lfs merge=lfs -text
+hardware/mechanical/**/*.[sS][tT][lL] filter=lfs diff=lfs merge=lfs -text
+hardware/mechanical/**/*.[sS][tT][eE][pP] filter=lfs diff=lfs merge=lfs -text
+hardware/mechanical/**/*.[sS][tT][pP] filter=lfs diff=lfs merge=lfs -text
+hardware/mechanical/**/*.3[mM][fF] filter=lfs diff=lfs merge=lfs -text
+hardware/mechanical/**/*.[gG][lL][bB] filter=lfs diff=lfs merge=lfs -text
+hardware/mechanical/**/*.[oO][bB][jJ] filter=lfs diff=lfs merge=lfs -text
+hardware/mechanical/**/*.[gG][cC][oO][dD][eE] filter=lfs diff=lfs merge=lfs -text
+
+# These four compact text templates were already stored directly in Git.
+# Keep their bytes and normal text diffs without requiring LFS pointers.
+hardware/mechanical/fabrication/templates/cat-head-cardboard-fabrication-v1/assembly/accepted-panels-3d.obj !filter !diff !merge -text
+hardware/mechanical/fabrication/templates/cat-head-wireframe-prototype/versions/v1-shape-approved-cardboard-prototype/panel-candidates/candidate-panels-3d.obj !filter !diff !merge -text
+hardware/mechanical/fabrication/templates/cat-head-wireframe-prototype/versions/v1-shape-approved-cardboard-prototype/panel-candidates/candidate-panels-combined.obj !filter !diff !merge -text
+hardware/mechanical/fabrication/templates/cat-head-wireframe-prototype/versions/v1-shape-approved-cardboard-prototype/panel-candidates/eye-insert-panels.obj !filter !diff !merge -text
+
+# Preserve the three relative link stubs on Windows checkouts without symlinks.
+hardware/mechanical/fabrication/3d-print/cat-head-midsize-bm-2026/releases/mouth-rev113/CAT_HEAD_MEDIUM_ILYA_FINAL_HEAD_REV113.stl !filter !diff !merge -text
+hardware/mechanical/fabrication/3d-print/cat-head-midsize-bm-2026/releases/mouth-rev113/CAT_HEAD_MEDIUM_LEFT_EYE_TRANSLUCENT_PANE_REV113.stl !filter !diff !merge -text
+hardware/mechanical/fabrication/3d-print/cat-head-midsize-bm-2026/releases/mouth-rev113/CAT_HEAD_MEDIUM_RIGHT_EYE_TRANSLUCENT_PANE_REV113.stl !filter !diff !merge -text

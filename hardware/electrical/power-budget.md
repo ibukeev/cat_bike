@@ -14,7 +14,7 @@ Estimate LED current, battery needs, fuse sizing, and runtime for the Cat Bike L
 - Phase 1 should include independent LED zones and reserved interfaces for later head, tail, panel, and wheel zones.
 - Battery and power distribution should be sized for the likely whole-bike build, not just the first installed Phase 1 zones.
 - Phase 1 should reserve fused branch capacity and connectors for later cat head, tail, and body panel loads.
-- The 330 mm cat head uses fourteen individually controlled side-glow fibers, eight eye pixels, and twenty-eight facet pixels; see the [formal lighting development plan](leds/cat-head-lighting-development-plan.md).
+- The earlier 330 mm cat head plan assumed fourteen individually controlled side-glow fibers, eight eye pixels, and twenty-eight facet pixels; see the [formal lighting development plan](../../archive/cat-head-2026/hardware/electrical/leds/cat-head-lighting-development-plan.md).
 
 ## Phase 1 LED Count Estimate
 

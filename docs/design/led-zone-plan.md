@@ -39,9 +39,9 @@ These AI-assisted references are not build drawings. Use them only to preserve t
 
 | Reference | Use | Notes |
 |---|---|---|
-| [phase1-led-reference-v1-too-busy.png](../../assets/photos/Concepts/Bio-Luminescent%20Abyssinian/Phase_1_LED_References/phase1-led-reference-v1-too-busy.png) | Rejected iteration | Too busy; includes wheel/handlebar/basket lighting ideas that are not Phase 1 targets. |
-| [phase1-led-reference-v2-simplified.png](../../assets/photos/Concepts/Bio-Luminescent%20Abyssinian/Phase_1_LED_References/phase1-led-reference-v2-simplified.png) | Simplified direction | Useful for lower frame, fork, rack, and underglow restraint. |
-| [phase1-led-reference-v3-current.png](../../assets/photos/Concepts/Bio-Luminescent%20Abyssinian/Phase_1_LED_References/phase1-led-reference-v3-current.png) | Current Phase 1 reference | Best current reference for clean Phase 1 lighting: no wheel lights, no handlebar lights, unlit flag post, restrained basket underside glow. |
+| [phase1-led-reference-v1-too-busy.png](../../assets/photos/Concepts/Selected/Bio-Luminescent%20Abyssinian/Phase_1_LED_References/phase1-led-reference-v1-too-busy.png) | Rejected iteration | Too busy; includes wheel/handlebar/basket lighting ideas that are not Phase 1 targets. |
+| [phase1-led-reference-v2-simplified.png](../../assets/photos/Concepts/Selected/Bio-Luminescent%20Abyssinian/Phase_1_LED_References/phase1-led-reference-v2-simplified.png) | Simplified direction | Useful for lower frame, fork, rack, and underglow restraint. |
+| [phase1-led-reference-v3-current.png](../../assets/photos/Concepts/Selected/Bio-Luminescent%20Abyssinian/Phase_1_LED_References/phase1-led-reference-v3-current.png) | Current Phase 1 reference | Best current reference for clean Phase 1 lighting: no wheel lights, no handlebar lights, unlit flag post, restrained basket underside glow. |
 
 Current Phase 1 visual rules:
 
