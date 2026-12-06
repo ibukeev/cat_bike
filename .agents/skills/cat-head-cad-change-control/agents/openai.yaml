@@ -1,12 +1,6 @@
 interface:
-  display_name: "Cat Head CAD Change Control"
-  short_description: "Gate structural CAD changes before geometry edits"
-  default_prompt: "Use $cat-head-cad-change-control to plan and verify this cat-head CAD change."
-dependencies:
-  tools:
-    - type: "mcp"
-      value: "freecad"
-      description: "Restricted local FreeCAD modeling, selection, measurement, and verification tools"
-      transport: "stdio"
+  display_name: "Cat Head CAD Review"
+  short_description: "Review cat-head fit and assembly in Fusion"
+  default_prompt: "Use $cat-head-cad-change-control to show how this cat-head change fits with its neighboring parts in Fusion."
 policy:
   allow_implicit_invocation: true

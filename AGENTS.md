@@ -41,6 +41,15 @@ No project-specific build system is committed yet. When adding one, document exa
 
 Avoid commands that depend on local absolute paths. Use environment variables for machine-specific configuration.
 
+Start the Fusion rebuild with the [project plan](docs/design/cat-head-project-plan.md)
+and [cat-head CAD review skill](.agents/skills/cat-head-cad-change-control/SKILL.md).
+The skill routes legacy changes to a separate procedure. The Fusion sketches live under
+`hardware/mechanical/fabrication/templates/cat-head-parametric-skeleton/`.
+Run `python -B -m unittest discover -s tests/automated -p "test_cat_head*skelet*.py"`
+with NumPy for the sketch tests. See `docs/design/cat-head-skeleton-v5.md`
+for the eye and mouth openings and Fusion MCP rebuild steps. Keep generated CAD in the
+ignored `out/` folder. These studies do not alter the retained print packages.
+
 ## Coding Style & Naming Conventions
 
 Follow the conventions of the language introduced for each module. Use consistent indentation within a file, descriptive names, and small functions that map to a clear hardware or behavior concern. Prefer names like `rear_harness_power_budget.md` or `export_pixelblaze_patterns.py` over abbreviations.

@@ -30,6 +30,7 @@ The repository tracks electrical design, Pixelblaze controller patterns, LED lay
 
 ## Current build records
 
+- [Cat-head project plan](docs/design/cat-head-project-plan.md) for the Fusion rebuild and [restart notes](docs/design/cat-head-restart-plan.md) for the field findings and older designs.
 - [Lighting: mapper, patterns, setup, and validation](software/pixelblaze-patterns/mvp-bike/README.md).
 - [Retained fabrication packages](hardware/mechanical/fabrication/3d-print/README.md): tiny prototypes, midsize Burning Man head, and controller enclosure.
 - [Cleanup record and verified GitHub backup](docs/PROJECT_CLEANUP_PLAN.md).
